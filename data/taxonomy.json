@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-04-29T09:55:48.484Z",
-  "repoCount": 459,
+  "repoCount": 460,
   "repos": {
     "CatchTheTornado/text-extract-api": {
       "name": "CatchTheTornado/text-extract-api",
@@ -4171,6 +4171,16 @@
       "tags": [
         "demo",
         "early"
+      ]
+    },
+    "harry0703/MoneyPrinterTurbo": {
+      "name": "harry0703/MoneyPrinterTurbo",
+      "category": "fullstack/fullstack-apps",
+      "summary": "All-in-one Python app that turns a topic or keyword into a finished HD short video: an LLM writes the script, then it pulls stock footage (Pexels, Pixabay) or generates clips via text-to-video APIs, adds TTS voiceover (free Edge TTS or a dozen paid voices), word-level subtitles, and background music, and renders 9:16, 16:9, or 1:1 output. Runs as a WebUI, API, or CLI with batch generation and optional one-click upload to TikTok, Instagram, and YouTube Shorts.",
+      "useIf": "You want to batch-produce short-form videos for Shorts, Reels, or TikTok from a topic without editing them by hand.",
+      "tags": [
+        "actively-maintained",
+        "production-ready"
       ]
     }
   }

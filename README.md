@@ -2,7 +2,7 @@
 
 > Hand-curated reference of GitHub repos for engineers building LLM apps. Organized by where each tool sits in your stack — pick a layer, find the picks, ship.
 
-**459 curated repos · 30 categories · last refreshed 2026-04-27**
+**460 curated repos · 30 categories · last refreshed 2026-04-27**
 
 Every entry has a hand-written summary written from the actual README (not the GitHub About blurb), a freshness signal (🟢/🟡/🔴), and the most-used picks call out who they're for. The taxonomy is built around the layers of an LLM application — models, frameworks, agents, memory, retrieval, eval, observability — not around how things sound on a launch tweet.
 
@@ -18,7 +18,7 @@ Every entry has a hand-written summary written from the actual README (not the G
 | [🤖 Specialized Agents](./specialized-agents) | Pre-built agents for common high-value tasks. Use as products or read the source as reference architectures. | 84 |
 | [📚 Learn From Examples](./learn) | Repos where the value is in reading the source, not running the binary. | 101 |
 | [🔬 Adjacent Domains](./adjacent) | Not strictly LLM tooling, but useful when your AI app reaches into these areas. | 51 |
-| [🚀 Full-Stack Apps](./fullstack) | Complete, runnable LLM apps — clone, configure, ship. | 35 |
+| [🚀 Full-Stack Apps](./fullstack) | Complete, runnable LLM apps — clone, configure, ship. | 36 |
 
 ---
 

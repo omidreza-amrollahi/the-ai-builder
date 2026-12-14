@@ -1,7 +1,7 @@
 {
   "fetchedAt": "2026-04-27T11:50:29.110Z",
   "listCount": 33,
-  "repoCount": 518,
+  "repoCount": 519,
   "lists": [
     {
       "name": "Document Extraction",
@@ -9561,7 +9561,7 @@
     {
       "name": "Manually Added",
       "description": "Repos added manually via the pipeline (not in the user's GitHub starred lists). Preserved across refreshes by data/additions.json.",
-      "count": 35,
+      "count": 36,
       "repositories": [
         {
           "name": "hesreallyhim/awesome-claude-code",
@@ -10225,6 +10225,34 @@
           "pushedAt": "2026-11-30T07:15:29Z",
           "archived": false,
           "topics": []
+        },
+        {
+          "name": "harry0703/MoneyPrinterTurbo",
+          "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+          "homepage": null,
+          "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
+          "stars": 147600,
+          "forks": 23800,
+          "language": "Python",
+          "license": "MIT",
+          "pushedAt": "2026-12-14T08:41:42Z",
+          "archived": false,
+          "topics": [
+            "ai-video-generator",
+            "content-creation",
+            "ffmpeg",
+            "instagram-reels",
+            "llm",
+            "python",
+            "short-video",
+            "subtitles",
+            "text-to-speech",
+            "tiktok",
+            "video-automation",
+            "video-workflow",
+            "workflow-automation",
+            "youtube-shorts"
+          ]
         }
       ]
     }
