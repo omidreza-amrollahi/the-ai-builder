@@ -1,7 +1,7 @@
 {
   "fetchedAt": "2026-04-27T11:50:29.110Z",
   "listCount": 33,
-  "repoCount": 514,
+  "repoCount": 518,
   "lists": [
     {
       "name": "Document Extraction",
@@ -9561,7 +9561,7 @@
     {
       "name": "Manually Added",
       "description": "Repos added manually via the pipeline (not in the user's GitHub starred lists). Preserved across refreshes by data/additions.json.",
-      "count": 31,
+      "count": 35,
       "repositories": [
         {
           "name": "hesreallyhim/awesome-claude-code",
@@ -10144,6 +10144,87 @@
             "puppeteer",
             "selenium"
           ]
+        },
+        {
+          "name": "microsoft/SkillOpt",
+          "url": "https://github.com/microsoft/SkillOpt",
+          "homepage": "https://aka.ms/skillopt",
+          "description": "Train agent skills like you train neural networks — with epochs, (mini-)batchsize, learning rates, and validation gates — but without touching model weights.",
+          "stars": 19688,
+          "forks": 1875,
+          "language": "Python",
+          "license": "MIT",
+          "pushedAt": "2026-12-14T02:10:31Z",
+          "archived": false,
+          "topics": [
+            "agent-skills",
+            "agentopt",
+            "ai-agents",
+            "llm-agents",
+            "prompt-optimization",
+            "self-evolving-agents",
+            "skill-learning"
+          ]
+        },
+        {
+          "name": "Graphify-Labs/graphify",
+          "url": "https://github.com/Graphify-Labs/graphify",
+          "homepage": "https://www.graphify.com",
+          "description": "Shared codebase context for agents and humans.",
+          "stars": 159300,
+          "forks": 15400,
+          "language": "Python",
+          "license": "Apache-2.0",
+          "pushedAt": "2026-12-13T21:58:47Z",
+          "archived": false,
+          "topics": [
+            "ai-agents",
+            "antigravity",
+            "ast",
+            "claude-code",
+            "code-analysis",
+            "code-search",
+            "codex",
+            "cursor",
+            "developer-tools",
+            "gemini",
+            "graphify",
+            "graphrag",
+            "knowledge-graph",
+            "leiden",
+            "llm",
+            "mcp",
+            "openclaw",
+            "rag",
+            "skills",
+            "tree-sitter"
+          ]
+        },
+        {
+          "name": "firecrawl/anydoc",
+          "url": "https://github.com/firecrawl/anydoc",
+          "homepage": "https://firecrawl.github.io/anydoc/",
+          "description": "Fast Rust library that converts documents (Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF) into clean GitHub-Flavored Markdown.",
+          "stars": 23330,
+          "forks": 1512,
+          "language": "Rust",
+          "license": "MIT",
+          "pushedAt": "2026-11-18T20:15:50Z",
+          "archived": false,
+          "topics": []
+        },
+        {
+          "name": "browser-use/jev-ultrafast",
+          "url": "https://github.com/browser-use/jev-ultrafast",
+          "homepage": "https://browser-use.com",
+          "description": "Fastest and cheapest web agent",
+          "stars": 23400,
+          "forks": 1700,
+          "language": "Python",
+          "license": "MIT",
+          "pushedAt": "2026-11-30T07:15:29Z",
+          "archived": false,
+          "topics": []
         }
       ]
     }

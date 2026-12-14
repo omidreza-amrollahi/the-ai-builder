@@ -4,7 +4,7 @@
 
 > The building blocks of an LLM app. Pick one from each row as you compose your stack.
 
-**123 repos across 8 categories**
+**124 repos across 8 categories**
 
 ---
 
@@ -16,7 +16,7 @@
 - [Memory & State](#memory-state) (5)
 - [Tool Use & MCP](#tool-use-mcp) (10)
 - [Vector DBs & Retrieval](#vector-dbs-retrieval) (10)
-- [Document Processing](#document-processing) (25)
+- [Document Processing](#document-processing) (26)
 - [Data Connectors](#data-connectors) (19)
 
 ---
@@ -509,10 +509,11 @@ Parse PDFs, scrape pages, chunk content. The 'ingest' side of RAG.
 🔗 [ocrmypdf.readthedocs.io](http://ocrmypdf.readthedocs.io/)
 
 <details>
-<summary>Show 20 more</summary>
+<summary>Show 21 more</summary>
 
 | Repo | ⭐ | Language | What it does |
 |------|--:|----------|--------------|
+| [firecrawl/anydoc](https://github.com/firecrawl/anydoc) | 23.3k | Rust | Rust library from Firecrawl that converts Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF into GitHub-flavored Markdown in single-digit milliseconds, with one consistent output across formats. Ships Node.js, Python, and WebAssembly bindings, a CLI, and an Agent Skill; scanned pages need the opt-in hosted OCR (Firecrawl Parse). |
 | [deepseek-ai/DeepSeek-OCR](https://github.com/deepseek-ai/DeepSeek-OCR) | 22.9k | Python | DeepSeek's research model that explores 'optical compression' — encoding document images as a small number of vision tokens for downstream LLM understanding. Officially supported in vLLM; processes PDFs at ~2500 tokens/sec on an A100. |
 | [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) | 19.5k | Java | Java-based PDF parser (with Python/Node SDKs) that extracts Markdown, JSON with bounding boxes, HTML, and Tagged PDF, claiming #1 benchmark accuracy on 200 real-world PDFs. Has a deterministic local mode plus an AI hybrid mode for OCR, complex tables, and formulas. |
 | [getomni-ai/zerox](https://github.com/getomni-ai/zerox) | 12.2k | TypeScript | Dead-simple OCR library (Node and Python) that converts each page of a document to an image and asks a vision model (OpenAI, Anthropic, Gemini, Bedrock, Vertex) for Markdown. The whole approach is a few hundred lines, useful when you want a vision-LLM OCR pipeline without a heavy framework. |

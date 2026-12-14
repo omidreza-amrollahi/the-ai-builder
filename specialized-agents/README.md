@@ -4,16 +4,16 @@
 
 > Pre-built agents for common high-value tasks. Use as products or read the source as reference architectures.
 
-**82 repos across 4 categories**
+**84 repos across 4 categories**
 
 ---
 
 ## 📑 In this group
 
 - [Coding Agents](#coding-agents) (34)
-- [Browser & Computer Automation](#browser-computer-automation) (18)
+- [Browser & Computer Automation](#browser-computer-automation) (19)
 - [Deep Research](#deep-research) (19)
-- [Code Understanding](#code-understanding) (11)
+- [Code Understanding](#code-understanding) (12)
 
 ---
 
@@ -169,12 +169,13 @@ Drive a browser or full computer with an LLM.
 `archived`
 
 <details>
-<summary>Show 13 more</summary>
+<summary>Show 14 more</summary>
 
 | Repo | ⭐ | Language | What it does |
 |------|--:|----------|--------------|
 | [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop) | 29.5k | TypeScript | ByteDance's multimodal agent stack, shipping Agent TARS (a CLI/Web UI general-purpose GUI agent with MCP integration) and UI-TARS Desktop (a native desktop app that drives the local computer or browser via the UI-TARS vision-language model). Targets full computer-use scenarios with vision-based GUI operation. |
 | [microsoft/OmniParser](https://github.com/microsoft/OmniParser) | 24.7k | Jupyter Notebook | Vision-only screen parser that turns UI screenshots into structured element descriptions so LLMs (GPT-4V, Claude, etc.) can ground actions in the right region. V2 ships with a Windows VM control demo (OmniTool) supporting OpenAI, DeepSeek, Qwen, and Anthropic Computer Use. |
+| [browser-use/jev-ultrafast](https://github.com/browser-use/jev-ultrafast) | 23.4k | Python | Browser Use × TypeSafe experiment: a browser agent that turns each page into a numbered element table and picks the operation and target element in one model request, with a small LLM writing text only for TYPE_TEXT and no screenshots in the loop. The approach now ships as ultrafast mode in browser-use (mode='ultrafast'); this repo stays up as the original, small-enough-to-read reference. |
 | [browserbase/stagehand](https://github.com/browserbase/stagehand) | 22.4k | TypeScript | A browser-agent SDK that lets you mix natural-language steps with explicit Playwright-style code in the same script, with action preview, caching, and self-healing when sites change. Works best with an LLM key plus Browserbase credentials. |
 | [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) | 21.4k | Python | Browser-automation framework that combines vision LLMs with Playwright so a swarm of agents can complete workflows on websites without hand-coded XPaths or selectors. |
 | [browser-use/web-ui](https://github.com/browser-use/web-ui) | 15.9k | Python | Gradio web UI on top of the browser-use library that lets you drive an LLM browser agent with persistent sessions and your own Chrome profile, supporting OpenAI, Anthropic, Gemini, DeepSeek, Ollama, and others. |
@@ -273,6 +274,18 @@ Multi-step research agents that produce reports with citations.
 
 Tools that turn a codebase into LLM-ready context.
 
+#### [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)
+
+⭐ 159.3k · 🐍 Python · 📜 Apache-2.0 · 🟢 Active
+
+> CLI and coding-agent skill that maps a codebase plus its docs, SQL schemas, configs, and PDFs into a queryable knowledge graph. Code is parsed locally with tree-sitter (no LLM, nothing leaves your machine), every edge is tagged EXTRACTED or INFERRED, and the output is graph.html, GRAPH_REPORT.md, and graph.json rather than embeddings in a vector store. Installs into Claude Code, Cursor, Codex, and 20+ other assistants; a paid hosted version adds always-on cross-repo graphs.
+
+**Use if:** You want your coding agent to query a persistent map of how your codebase fits together instead of grepping files every session.
+
+`cli` `actively-maintained`
+
+🔗 [www.graphify.com](https://www.graphify.com)
+
 #### [yamadashy/repomix](https://github.com/yamadashy/repomix)
 
 ⭐ 24k · 🔷 TypeScript · 📜 MIT · 🟢 Active
@@ -315,21 +328,12 @@ Tools that turn a codebase into LLM-ready context.
 
 🔗 [gitingest.com](https://gitingest.com)
 
-#### [github/codeql](https://github.com/github/codeql)
-
-⭐ 9.5k · CodeQL · 📜 MIT · 🟢 Active
-
-> GitHub's open-source library of CodeQL queries and standard libraries that power Code Scanning and GitHub Advanced Security — a semantic code-querying engine for finding security vulnerabilities by treating code as data.
-
-`library` `actively-maintained` `production-ready`
-
-🔗 [codeql.github.com](https://codeql.github.com)
-
 <details>
-<summary>Show 6 more</summary>
+<summary>Show 7 more</summary>
 
 | Repo | ⭐ | Language | What it does |
 |------|--:|----------|--------------|
+| [github/codeql](https://github.com/github/codeql) | 9.5k | CodeQL | GitHub's open-source library of CodeQL queries and standard libraries that power Code Scanning and GitHub Advanced Security — a semantic code-querying engine for finding security vulnerabilities by treating code as data. |
 | [mufeedvh/code2prompt](https://github.com/mufeedvh/code2prompt) | 7.3k | Rust | A fast Rust CLI (with a Python SDK and an MCP server) that ingests a codebase into a single LLM prompt with source tree, Handlebars templating, token tracking, and Git diff/log integration. Respects .gitignore and supports an interactive TUI. |
 | [potpie-ai/potpie](https://github.com/potpie-ai/potpie) | 5.4k | Python | Parses a repository into a Neo4j knowledge graph of files, classes, functions, and call relationships, then runs agents grounded in that graph for spec-driven development on large codebases. Stack is FastAPI + Celery + Postgres + Redis with LiteLLM for model routing. |
 | [sourcebot-dev/sourcebot](https://github.com/sourcebot-dev/sourcebot) | 3.3k | TypeScript | A self-hosted code search, code navigation, and 'Ask Sourcebot' Q&A tool over multi-repo codebases hosted anywhere. Reasoning models use built-in code search and goto-def tools to answer with inline citations and navigable snippets. |
