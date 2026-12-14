@@ -4,13 +4,13 @@
 
 > Complete, runnable LLM apps — clone, configure, ship.
 
-**35 repos across 3 categories**
+**36 repos across 3 categories**
 
 ---
 
 ## 📑 In this group
 
-- [Full-Stack AI Apps](#full-stack-ai-apps) (23)
+- [Full-Stack AI Apps](#full-stack-ai-apps) (24)
 - [Boilerplates & Starters](#boilerplates-starters) (11)
 - [Wearables & Edge Hardware](#wearables-edge-hardware) (1)
 
@@ -27,6 +27,16 @@ End-to-end open-source apps you can deploy as-is.
 > The de-facto Gradio web UI for Stable Diffusion: txt2img, img2img, inpainting/outpainting, upscalers, textual inversion, X/Y/Z plots, attention syntax, and a vast extension ecosystem. Self-hosted and runs on modest GPUs.
 
 **Use if:** You want a feature-complete local Stable Diffusion playground with the largest extension and tutorial ecosystem, and you don't need a node graph (for that, pick ComfyUI).
+
+`actively-maintained` `production-ready`
+
+#### [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)
+
+⭐ 147.6k · 🐍 Python · 📜 MIT · 🟢 Active
+
+> All-in-one Python app that turns a topic or keyword into a finished HD short video: an LLM writes the script, then it pulls stock footage (Pexels, Pixabay) or generates clips via text-to-video APIs, adds TTS voiceover (free Edge TTS or a dozen paid voices), word-level subtitles, and background music, and renders 9:16, 16:9, or 1:1 output. Runs as a WebUI, API, or CLI with batch generation and optional one-click upload to TikTok, Instagram, and YouTube Shorts.
+
+**Use if:** You want to batch-produce short-form videos for Shorts, Reels, or TikTok from a topic without editing them by hand.
 
 `actively-maintained` `production-ready`
 
@@ -64,21 +74,12 @@ End-to-end open-source apps you can deploy as-is.
 
 🔗 [screenshottocode.com](https://screenshottocode.com)
 
-#### [zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt)
-
-⭐ 57.2k · 🐍 Python · 📜 Apache-2.0 · 🟢 Active
-
-> A self-hostable application for asking questions about your own documents using local LLMs and embeddings, with no data leaving your environment. Provides an OpenAI-compatible API plus a Gradio UI.
-
-`framework` `production-ready`
-
-🔗 [privategpt.dev](https://privategpt.dev)
-
 <details>
-<summary>Show 18 more</summary>
+<summary>Show 19 more</summary>
 
 | Repo | ⭐ | Language | What it does |
 |------|--:|----------|--------------|
+| [zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt) | 57.2k | Python | A self-hostable application for asking questions about your own documents using local LLMs and embeddings, with no data leaving your environment. Provides an OpenAI-compatible API plus a Gradio UI. |
 | [LAION-AI/Open-Assistant](https://github.com/LAION-AI/Open-Assistant) | 37.4k | Python | LAION's now-paused community project to build an open chat-based assistant on par with ChatGPT, including the data-collection web app, RLHF training code, and inference stack. Repo is preserved for the released datasets and models. |
 | [drawdb-io/drawdb](https://github.com/drawdb-io/drawdb) | 37.1k | JavaScript | Browser-based ER diagram editor and SQL generator that lets you build database schemas, import/export SQL scripts, and generate migrations across MariaDB, Postgres, MySQL, SQL Server, and SQLite without an account. |
 | [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | 34.3k | Python | A self-hostable personal AI app that lets you chat with the web or your own notes, files, and tools, with custom agents, scheduled automations, and a deep-research mode. Works with online and local LLMs. |

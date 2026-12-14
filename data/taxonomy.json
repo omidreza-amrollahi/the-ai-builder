@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-04-29T09:55:48.484Z",
-  "repoCount": 455,
+  "repoCount": 460,
   "repos": {
     "CatchTheTornado/text-extract-api": {
       "name": "CatchTheTornado/text-extract-api",
@@ -4129,6 +4129,56 @@
       "tags": [
         "framework",
         "library",
+        "actively-maintained",
+        "production-ready"
+      ]
+    },
+    "microsoft/SkillOpt": {
+      "name": "microsoft/SkillOpt",
+      "category": "build-quality/prompt-engineering",
+      "summary": "Microsoft Research optimizer that treats an agent's skill document as trainable state: a separate optimizer model turns scored rollouts into bounded add/delete/replace edits, and an edit is kept only if it improves a held-out validation score. Ships a compact best_skill.md (typically 300–2,000 tokens) that runs on the unchanged model, with OpenAI, Azure, Claude, Qwen, and MiniMax backends plus a nightly SkillOpt-Sleep CLI for Claude Code, Codex, and Copilot.",
+      "useIf": "You want to tune an agent's skill or prompt file against a benchmark with validation-gated, measurable gains instead of editing it by hand.",
+      "tags": [
+        "library",
+        "cli",
+        "actively-maintained"
+      ]
+    },
+    "Graphify-Labs/graphify": {
+      "name": "Graphify-Labs/graphify",
+      "category": "specialized-agents/code-understanding",
+      "summary": "CLI and coding-agent skill that maps a codebase plus its docs, SQL schemas, configs, and PDFs into a queryable knowledge graph. Code is parsed locally with tree-sitter (no LLM, nothing leaves your machine), every edge is tagged EXTRACTED or INFERRED, and the output is graph.html, GRAPH_REPORT.md, and graph.json rather than embeddings in a vector store. Installs into Claude Code, Cursor, Codex, and 20+ other assistants; a paid hosted version adds always-on cross-repo graphs.",
+      "useIf": "You want your coding agent to query a persistent map of how your codebase fits together instead of grepping files every session.",
+      "tags": [
+        "cli",
+        "actively-maintained"
+      ]
+    },
+    "firecrawl/anydoc": {
+      "name": "firecrawl/anydoc",
+      "category": "stack/document-processing",
+      "summary": "Rust library from Firecrawl that converts Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF into GitHub-flavored Markdown in single-digit milliseconds, with one consistent output across formats. Ships Node.js, Python, and WebAssembly bindings, a CLI, and an Agent Skill; scanned pages need the opt-in hosted OCR (Firecrawl Parse).",
+      "tags": [
+        "library",
+        "cli",
+        "actively-maintained"
+      ]
+    },
+    "browser-use/jev-ultrafast": {
+      "name": "browser-use/jev-ultrafast",
+      "category": "specialized-agents/browser-automation",
+      "summary": "Browser Use × TypeSafe experiment: a browser agent that turns each page into a numbered element table and picks the operation and target element in one model request, with a small LLM writing text only for TYPE_TEXT and no screenshots in the loop. The approach now ships as ultrafast mode in browser-use (mode='ultrafast'); this repo stays up as the original, small-enough-to-read reference.",
+      "tags": [
+        "demo",
+        "early"
+      ]
+    },
+    "harry0703/MoneyPrinterTurbo": {
+      "name": "harry0703/MoneyPrinterTurbo",
+      "category": "fullstack/fullstack-apps",
+      "summary": "All-in-one Python app that turns a topic or keyword into a finished HD short video: an LLM writes the script, then it pulls stock footage (Pexels, Pixabay) or generates clips via text-to-video APIs, adds TTS voiceover (free Edge TTS or a dozen paid voices), word-level subtitles, and background music, and renders 9:16, 16:9, or 1:1 output. Runs as a WebUI, API, or CLI with batch generation and optional one-click upload to TikTok, Instagram, and YouTube Shorts.",
+      "useIf": "You want to batch-produce short-form videos for Shorts, Reels, or TikTok from a topic without editing them by hand.",
+      "tags": [
         "actively-maintained",
         "production-ready"
       ]

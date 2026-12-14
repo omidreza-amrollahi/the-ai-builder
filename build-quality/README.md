@@ -4,7 +4,7 @@
 
 > Tools you reach for after the prototype works but before you trust it in production.
 
-**41 repos across 4 categories**
+**42 repos across 4 categories**
 
 ---
 
@@ -13,7 +13,7 @@
 - [Evaluation](#evaluation) (17)
 - [Observability & Tracing](#observability-tracing) (8)
 - [Testing](#testing) (4)
-- [Prompt Engineering & Optimization](#prompt-engineering-optimization) (12)
+- [Prompt Engineering & Optimization](#prompt-engineering-optimization) (13)
 
 ---
 
@@ -238,21 +238,24 @@ Programmatic prompt construction, optimization, structured outputs.
 
 🔗 [dspy.ai](https://dspy.ai)
 
-#### [dottxt-ai/outlines](https://github.com/dottxt-ai/outlines)
+#### [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt)
 
-⭐ 13.7k · 🐍 Python · 📜 Apache-2.0 · 🟢 Active
+⭐ 19.7k · 🐍 Python · 📜 MIT · 🟢 Active
 
-> Library for guaranteed structured generation from any LLM — pass a Python type, Pydantic model, regex, or grammar and Outlines constrains decoding to match. Works across OpenAI, Ollama, vLLM, and others with a unified `model(prompt, output_type)` API.
+> Microsoft Research optimizer that treats an agent's skill document as trainable state: a separate optimizer model turns scored rollouts into bounded add/delete/replace edits, and an edit is kept only if it improves a held-out validation score. Ships a compact best_skill.md (typically 300–2,000 tokens) that runs on the unchanged model, with OpenAI, Azure, Claude, Qwen, and MiniMax backends plus a nightly SkillOpt-Sleep CLI for Claude Code, Codex, and Copilot.
 
-`library` `actively-maintained` `production-ready`
+**Use if:** You want to tune an agent's skill or prompt file against a benchmark with validation-gated, measurable gains instead of editing it by hand.
 
-🔗 [dottxt-ai.github.io](https://dottxt-ai.github.io/outlines/)
+`library` `cli` `actively-maintained`
+
+🔗 [aka.ms](https://aka.ms/skillopt)
 
 <details>
-<summary>Show 7 more</summary>
+<summary>Show 8 more</summary>
 
 | Repo | ⭐ | Language | What it does |
 |------|--:|----------|--------------|
+| [dottxt-ai/outlines](https://github.com/dottxt-ai/outlines) | 13.7k | Python | Library for guaranteed structured generation from any LLM — pass a Python type, Pydantic model, regex, or grammar and Outlines constrains decoding to match. Works across OpenAI, Ollama, vLLM, and others with a unified `model(prompt, output_type)` API. |
 | [mshumer/gpt-prompt-engineer](https://github.com/mshumer/gpt-prompt-engineer) | 9.7k | Jupyter Notebook | A Colab/Jupyter notebook that, given a task description and test cases, generates many candidate prompts and ranks them in an ELO tournament using GPT-as-judge to surface the best one. Includes a classification-tasks variant. |
 | [microsoft/TypeChat](https://github.com/microsoft/TypeChat) | 8.7k | TypeScript | Microsoft library that replaces prompt engineering with schema engineering: define TypeScript types for the intents your app supports, and TypeChat builds the prompt, validates the LLM's reply against the schema, and repairs non-conforming output through follow-up calls. Available for TypeScript, Python, and C#. |
 | [spdustin/ChatGPT-AutoExpert](https://github.com/spdustin/ChatGPT-AutoExpert) | 6.7k | JavaScript | A set of carefully engineered Custom Instructions / prompt packs for ChatGPT (general 'Chat' and coding-focused 'Dev' variants) designed to elicit more expert-level, structured answers. Prompts only, no code. |
